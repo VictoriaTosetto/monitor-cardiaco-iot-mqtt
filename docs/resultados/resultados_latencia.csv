@@ -1,0 +1,13 @@
+medida;componente;tipo;tempo_relogios_ms;rtt_ou_rede_ms;tempo_estimado_ms
+1;LED;comando -> acionamento;-168154;567;283.5
+2;LED;comando -> acionamento;-169334;555;277.5
+3;LED;comando -> acionamento;-170474;524;262.0
+4;LED;comando -> acionamento;-171548;551;275.5
+1;BUZZER;comando -> acionamento;-172677;521;260.5
+2;BUZZER;comando -> acionamento;-174021;546;273.0
+3;BUZZER;comando -> acionamento;-175302;523;261.5
+4;BUZZER;comando -> acionamento;-176751;555;277.5
+1;AD8232;deteccao -> recebimento;179698;179413;556.4
+2;AD8232;deteccao -> recebimento;180435;179949;757.4
+3;AD8232;deteccao -> recebimento;181252;180566;957.4
+4;AD8232;deteccao -> recebimento;181178;181093;356.4

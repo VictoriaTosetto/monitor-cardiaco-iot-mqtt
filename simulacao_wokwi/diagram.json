@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "author": "Victoria Brizolla de Carvalho Tosetto",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "chip-ad8232", "id": "ecg", "top": 48, "left": -220, "attrs": { "bpm": "75", "solto": "0", "ruido": "20" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 70, "left": 190, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led1", "top": 20, "left": 280, "attrs": { "color": "red" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 150, "left": 260, "attrs": { "volume": "0.3" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "ecg:3V3", "esp:3V3", "red", [] ],
+    [ "ecg:GND", "esp:GND.1", "black", [] ],
+    [ "ecg:OUTPUT", "esp:34", "green", [] ],
+    [ "ecg:LOP", "esp:32", "orange", [] ],
+    [ "ecg:LON", "esp:33", "blue", [] ],
+    [ "esp:2", "r1:1", "purple", [] ],
+    [ "r1:2", "led1:A", "purple", [] ],
+    [ "led1:C", "esp:GND.2", "black", [] ],
+    [ "esp:25", "bz1:2", "cyan", [] ],
+    [ "bz1:1", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}

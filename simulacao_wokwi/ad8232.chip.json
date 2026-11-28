@@ -1,0 +1,10 @@
+{
+  "name": "AD8232",
+  "author": "Victoria Brizolla de Carvalho Tosetto",
+  "pins": ["3V3", "GND", "OUTPUT", "LOP", "LON", "SDN"],
+  "controls": [
+    { "id": "bpm", "label": "Frequência cardíaca (BPM)", "type": "range", "min": 30, "max": 180, "step": 1 },
+    { "id": "solto", "label": "Eletrodo solto (0 = não, 1 = sim)", "type": "range", "min": 0, "max": 1, "step": 1 },
+    { "id": "ruido", "label": "Ruído (mV)", "type": "range", "min": 0, "max": 150, "step": 5 }
+  ]
+}
