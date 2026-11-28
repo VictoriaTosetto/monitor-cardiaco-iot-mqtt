@@ -16,7 +16,7 @@ Autora: **Victoria Brizolla de Carvalho Tosetto**
 
 O sistema foi implementado e validado no simulador **[Wokwi](https://wokwi.com)**, com o ESP32 simulado acessando a Internet de verdade. Como o Wokwi não tem o AD8232, o sensor foi modelado como um **chip personalizado** (pasta `simulacao_wokwi`) que gera um sinal de ECG sintético com BPM ajustável. O mesmo firmware pode ser gravado em uma placa física.
 
-📹 **Vídeo de demonstração:** [colocar o link do YouTube]
+📹 **Vídeo de demonstração:** https://youtu.be/p9cjO6dPykU
 
 ![Simulação no Wokwi com o alerta ativado](docs/img/prints/fig14_alerta.png)
 
